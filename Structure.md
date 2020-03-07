@@ -21,3 +21,9 @@ touch ComponentName.css
 
 This is a folder full of helper functions that are used globally. This directory contains any interactions with API's. 
 
+## Initial Setup
+
+* Added `reset.css` to `public/` and linked to in `index.html`
+> A browser’s default styles can interfere with the styles we actually want to apply. That’s why a CSS reset has been devised to provide a consistent base across all browsers.
+* Google font Poppins and Work Sans also linked to in `index.html` 
+* Directory structure of `src/` changed to include `components/` and `util/`
