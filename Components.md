@@ -1,7 +1,7 @@
 # Components
 
-* App
- * This is the root that renders the other components
+* App 
+  * This is the root that renders the other components
 
 * SeachBar
    * Renders a search bar that looks for songs
