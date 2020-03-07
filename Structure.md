@@ -19,5 +19,5 @@ touch ComponentName.css
 
 ## Util
 
-This directory contains any interactions with API's. 
+This is a folder full of helper functions that are used globally. This directory contains any interactions with API's. 
 
