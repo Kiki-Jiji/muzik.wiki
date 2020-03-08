@@ -1,7 +1,7 @@
 # Components
 
 * App 
-  * This is the root that renders the other components
+  * An App Component that serves as a parent component for all the other components and is responsible for rendering elements to the DOM
 
 * SeachBar
    * Renders a search bar that looks for songs
